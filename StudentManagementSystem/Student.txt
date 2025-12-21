@@ -1,0 +1,38 @@
+101,Ammar,19,A,95
+102,Waleed,21,A,95
+103,Oun,20,B,85
+104,Musab,19,A,95
+105,Abdullah,20,B,85
+106,Ahmed Raza,19,B,83
+107,Ali Khan,20,C,76
+108,Hamza Iqbal,18,A,91
+109,Muhammad Bilal,21,E,58
+110,Usman Zafar,19,D,66
+111,Saad Ahmed,20,B,84
+112,Hassan Ali,22,F,47
+113,Abdullah Tariq,19,C,71
+114,Farhan Nazir,21,D,62
+115,Sami Ullah,20,A,94
+116,Talha Yousaf,18,E,59
+117,Imran Malik,22,C,79
+118,Zain Abbas,20,B,82
+119,Asad Mehmood,19,A,90
+120,Faizan Shah,21,D,65
+121,Rehan Javed,20,C,73
+122,Shahid Rafiq,22,E,56
+123,Ahsan Qureshi,19,B,81
+124,Adnan Saleem,21,F,42
+125,Muneeb Aslam,20,A,92
+126,Noman Haider,19,D,67
+127,Abdul Hadi,21,C,74
+128,Shoaib Ahmed,22,E,55
+129,Kamran Nazir,20,B,86
+130,Haider Ali,18,A,95
+131,Zeeshan Akhtar,21,F,38
+132,Hammad Raza,20,D,61
+133,Mubashir Rehman,22,C,78
+134,Waqar Ilyas,19,B,88
+135,Moiz Anwar,20,E,57
+199,Daniyal,24,A,98
+200,Ibrahim,20,A,110
+201,warid,19,E,57
