@@ -104,3 +104,18 @@ This project demonstrates:
 - Exporting reports to CSV or Excel
 - Role-based access control
 - Authentication system
+
+## How to Run
+
+### Run the Student Management System
+
+1. Open the project folder:
+```bash
+cd Student-Management-System
+
+python -m venv venv
+venv\Scripts\activate
+
+pip install -r SMS\ Requirements.txt
+
+python code.py
