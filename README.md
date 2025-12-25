@@ -1,6 +1,6 @@
 # Student Management System
 
-A desktop-based Student Management System built with Python and CustomTkinter, designed to manage student records with persistent storage, advanced search, deletion history tracking, and built-in data analysis with visualizations.
+A GUI-based Student Management System built with Python and CustomTkinter, designed to manage student records with persistent storage, advanced search, deletion history tracking, and built-in data analysis with visualizations.
 
 This project was initially developed as part of an academic course and later refined to demonstrate strong Python fundamentals, GUI development, data handling, and analytical thinking.
 
